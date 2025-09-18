@@ -1,0 +1,67 @@
+.year-range {
+  position: absolute;
+  top: calc(215px + 530px / 2);
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  justify-content: space-between;
+  gap: 142px;
+
+  &__year {
+    font-weight: 700;
+    font-size: 200px;
+    line-height: 160px;
+    letter-spacing: -0.6rem;
+    text-align: center;
+
+    &.start {
+      color: var(--text-blue);
+    }
+
+    &.end {
+      color: var(--text-pink);
+    }
+  }
+
+  @media (max-width: 1024px) {
+    &__year {
+      font-weight: 700;
+      font-size: 160px;
+      line-height: 100%;
+    }
+  }
+
+  @media (max-width: 768px) {
+    position: static;
+    transform: none;
+    gap: initial;
+    width: 100%;
+
+    &__year {
+      font-size: 120px;
+      letter-spacing: -0.2rem;
+    }
+
+    &.end {
+      margin-right: 7px;
+    }
+  }
+
+  @media (max-width: 560px) {
+    &__year {
+      font-size: 100px;
+    }
+  }
+
+  @media (max-width: 450px) {
+    &__year {
+      font-size: 80px;
+    }
+  }
+
+  @media (max-width: 400px) {
+    &__year {
+      font-size: 56px;
+    }
+  }
+}

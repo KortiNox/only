@@ -1,0 +1,18 @@
+@use "variables";
+@use "normalize";
+@use "fonts";
+@use "core";
+
+// Components
+@use "../../components/PaginationDots";
+@use "../../components/SwipeComponent";
+@use "../../components/HistoryDates";
+@use "../../components/GradientLine";
+@use "../../components/YearRange";
+@use "../../components/Circle";
+@use "../../components/Lines";
+@use "../../components/Dot";
+@use "../../components/Base/Button";
+
+// Pages
+@use "../../pages/MainPage";

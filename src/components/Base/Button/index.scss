@@ -1,0 +1,28 @@
+.button-base {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 50px;
+  width: 50px;
+  border: 1px solid var(--blue-dark-50);
+  border-radius: 50%;
+
+  &:disabled {
+    opacity: 0.5;
+  }
+
+  &:hover {
+    background-color: var(--light);
+  }
+
+  &.mode {
+    &-white {
+      height: 40px;
+      width: 40px;
+      background-color: var(--light);
+      border: none;
+      box-shadow: 0px 0px 15px 0px #3877EE1A;
+    }
+  }
+}
